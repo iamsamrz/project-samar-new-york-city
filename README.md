@@ -1,5 +1,7 @@
 # Project Samar New York City
 
+[**Play now**](https://iamsamrz.github.io/project-samar-new-york-city/)
+
 Explore New York City, Long Island, and the Hudson Valley by bike in the browser. Start in Manhattan, Brooklyn, Queens, the Bronx, or Staten Island, or on the Brooklyn Bridge. The packaged map runs locally without a map service.
 
 ## Run locally
