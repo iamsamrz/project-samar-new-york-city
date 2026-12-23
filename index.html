@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151e20">
+  <title>Project Samar New York City</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main id="app">
+    <canvas id="scene" tabindex="-1" aria-label="Interactive 3D map of New York City and its region"></canvas>
+    <div class="vignette"></div>
+    <header>
+      <a class="brand" href="./" aria-label="Project Samar New York City home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>Project Samar<br>New York City</span>
+      </a>
+      <nav aria-label="View">
+        <button id="landmarks-open" type="button" disabled>Landmarks</button>
+        <button id="map-view" aria-pressed="true">Aerial</button>
+        <button id="ride-view" aria-pressed="false" disabled>Ride</button>
+        <button id="sound-view" type="button" aria-label="City sound" aria-pressed="true">Sound</button>
+      </nav>
+    </header>
+    <div class="environment">
+      <button id="bike-camera" type="button" title="Toggle chase view (V)" aria-pressed="false" hidden>Chase view</button>
+      <select id="weather-view" aria-label="Weather">
+        <option value="clear">Clear</option>
+        <option value="rain">Rain</option>
+        <option value="fog">Fog</option>
+        <option value="auto">Auto</option>
+      </select>
+      <button id="time-view" type="button" aria-label="Jump to night" title="Jump to night" disabled>3:54 PM</button>
+      <select id="ride-pace" aria-label="Bike pace" hidden>
+        <option value="cruise">Cruise</option>
+        <option value="city" selected>City pace</option>
+        <option value="sport">Sport</option>
+      </select>
+    </div>
+    <details id="launch" class="card">
+      <summary>Start a ride</summary>
+      <div class="launch-options">
+        <p class="location"><span></span> NYC, Long Island &amp; Hudson Valley</p>
+        <h1>New York<br>at street level.</h1>
+        <label for="start">Start from</label>
+        <select id="start">
+          <optgroup label="Manhattan">
+            <option value="flatiron">Flatiron District</option>
+            <option value="goelet">900 Broadway, East 20th Street</option>
+            <option value="park">Central Park South</option>
+            <option value="battery">The Battery</option>
+            <option value="whitehall">Whitehall Ferry Terminal</option>
+            <option value="washington">Washington Square</option>
+            <option value="bleecker">Bleecker Street</option>
+            <option value="doyers">Doyers Street, Chinatown</option>
+            <option value="harlem">Harlem</option>
+          </optgroup>
+          <optgroup label="Brooklyn">
+            <option value="brooklyn">Downtown Brooklyn</option>
+            <option value="bridge">Brooklyn Bridge</option>
+            <option value="greenpoint">Manhattan Avenue, Greenpoint</option>
+            <option value="greenpointbank">Green Point Savings Bank</option>
+            <option value="columbia">Columbia Street Waterfront</option>
+            <option value="dumbo">Washington Street, DUMBO</option>
+            <option value="berry">Berry Street, Williamsburg</option>
+          </optgroup>
+          <optgroup label="Queens">
+            <option value="queens">Court Square</option>
+            <option value="astoria">30th Avenue, Astoria</option>
+            <option value="steinwaytheatre">Astoria Theatre, Steinway Street</option>
+            <option value="woodbine">Woodbine Street, Ridgewood</option>
+          </optgroup>
+          <optgroup label="The Bronx">
+            <option value="bronx">Yankee Stadium</option>
+            <option value="belmont">Arthur Avenue, Belmont</option>
+            <option value="arthurpastry">Morrone Pastry Shop, Arthur Avenue</option>
+            <option value="fordham">East Fordham Road, Fordham</option>
+          </optgroup>
+          <optgroup label="Staten Island">
+            <option value="staten">St. George</option>
+            <option value="stgeorgeferry">St. George Ferry Terminal</option>
+            <option value="baystreet">Bay Street, St. George</option>
+            <option value="stgeorgetheatre">St. George Theatre, Hyatt Street</option>
+            <option value="nelson">Nelson Avenue, Great Kills</option>
+          </optgroup>
+        </select>
+        <label for="suggested-ride">Suggested ride</label>
+        <select id="suggested-ride">
+          <option value="">Free ride</option>
+        </select>
+        <button id="go" class="primary" disabled>Start riding <span aria-hidden="true">↗</span></button>
+        <div class="transit-starts">
+          <button id="commuter-open" class="station-link" type="button">Start at an LIRR or Metro-North station</button>
+          <button id="station-open" class="station-link" type="button">Start at a subway station</button>
+          <button id="bus-open" class="station-link" type="button">Start at a bike-rack bus stop</button>
+        </div>
+        <p id="map-hint">Drag to orbit · Shift-drag to pan · Scroll to zoom</p>
+      </div>
+    </details>
+    <aside id="selected-landmark" class="place-card" hidden>
+      <p id="place-borough" class="location"></p>
+      <strong id="place-name"></strong>
+      <a id="place-report" target="_blank" rel="noopener">Designation report ↗</a>
+      <button id="place-visit" type="button" class="primary" hidden></button>
+      <button id="place-clear" type="button" aria-label="Clear selected landmark">×</button>
+    </aside>
+    <div id="visit-elevator" aria-hidden="true" hidden></div>
+    <section id="landmark-visit" class="place-card" aria-label="Landmark visit" hidden>
+      <strong id="visit-name"></strong>
+      <p id="visit-status" role="status"></p>
+      <div id="visit-stairs" hidden>
+        <button id="visit-up" class="primary" type="button">Climb stairs</button>
+        <button id="visit-down" class="station-link" type="button">Go down</button>
+      </div>
+      <p id="visit-look">Drag or use the arrow keys to look around.</p>
+      <button id="visit-leave" class="station-link" type="button">Back to aerial view</button>
+    </section>
+    <div id="visit-walk-controls" aria-label="Observation deck walking controls" hidden>
+      <button type="button" data-walk-key="KeyW" aria-label="Walk forward">↑</button>
+      <button type="button" data-walk-key="KeyA" aria-label="Walk left">←</button>
+      <button type="button" data-walk-key="KeyS" aria-label="Walk backward">↓</button>
+      <button type="button" data-walk-key="KeyD" aria-label="Walk right">→</button>
+    </div>
+    <dialog id="landmarks" aria-labelledby="landmarks-title">
+      <div class="dialog-heading">
+        <h2 id="landmarks-title">Landmarks</h2>
+        <form method="dialog"><button aria-label="Close landmark picker">×</button></form>
+      </div>
+      <div class="landmark-filters">
+        <label>Search landmarks<input id="landmark-search" type="search" placeholder="Name of a landmark" autofocus></label>
+        <label>Area
+          <select id="landmark-borough">
+            <option value="">All areas</option>
+            <option>Manhattan</option><option>Brooklyn</option><option>Queens</option>
+            <option>The Bronx</option><option>Staten Island</option>
+            <option>Long Island</option><option>Hudson Valley</option>
+          </select>
+        </label>
+      </div>
+      <label class="landmark-mode">Route preference
+        <select id="landmark-route-mode">
+          <option value="auto">Bike and transit</option>
+          <option value="bus">Use a bike-rack bus</option>
+          <option value="lirr">Use the LIRR</option>
+          <option value="mnr">Use Metro-North</option>
+          <option value="subway">Use the subway</option>
+          <option value="ferry">Use a ferry</option>
+          <option value="bike">Bike only</option>
+        </select>
+      </label>
+      <p id="landmark-results" class="result-count" aria-live="polite"></p>
+      <ul id="landmark-list"></ul>
+    </dialog>
+    <section id="route-guidance" aria-label="Bike directions" hidden>
+      <p id="route-destination"></p>
+      <div class="route-step">
+        <span id="route-icon" aria-hidden="true"></span>
+        <strong id="route-instruction" role="status"></strong>
+        <span id="route-next-distance"></span>
+      </div>
+      <p id="route-summary"></p>
+      <details id="route-overview" hidden>
+        <summary>Route overview</summary>
+        <ol id="route-itinerary"></ol>
+      </details>
+      <button id="route-dismiss" type="button" aria-label="Cancel directions">×</button>
+    </section>
+    <section id="ride-status" class="card" aria-label="Ride status" hidden>
+      <p id="street-name" class="location"></p>
+      <p class="speed"><strong id="speed">0</strong> km/h</p>
+      <p class="keyboard"><kbd>W</kbd> pedal <kbd>A</kbd><kbd>D</kbd> steer <kbd>S</kbd> brake / reverse<br><kbd>H</kbd> hold to crouch, release to hop <kbd>B</kbd> bell</p>
+      <p id="skid-notice" role="status"></p>
+    </section>
+    <section id="bike-recovery" class="card" aria-label="Bike recovery" hidden>
+      <p id="bike-recovery-status" class="location" role="status"></p>
+      <button id="remount-bike" class="primary" type="button" aria-keyshortcuts="E" hidden>Get back on <kbd aria-hidden="true">E</kbd></button>
+    </section>
+    <dialog id="station-picker" aria-labelledby="station-picker-title">
+      <div class="dialog-heading">
+        <h2 id="station-picker-title">Subway stations</h2>
+        <form method="dialog"><button aria-label="Close transit stop picker">×</button></form>
+      </div>
+      <label class="station-search"><span id="station-label">Search stations</span><input id="station-search" type="search" placeholder="Station or borough" autofocus></label>
+      <p id="station-count" class="result-count" role="status"></p>
+      <ul id="station-results"></ul>
+    </dialog>
+    <section id="subway-card" class="card" aria-label="Subway boarding" hidden>
+      <h2 id="subway-title" role="status"></h2>
+      <p id="subway-status"></p>
+      <div id="subway-options">
+        <label>Subway line<select id="subway-line"></select></label>
+        <label>Exit station<select id="subway-destination"></select></label>
+      </div>
+      <button id="subway-action" class="primary" type="button" hidden></button>
+    </section>
+    <section id="commuter-card" class="card" aria-label="Commuter rail boarding" hidden>
+      <h2 id="commuter-title" role="status"></h2>
+      <p id="commuter-status"></p>
+      <div id="commuter-options">
+        <label>Railroad and branch<select id="commuter-line"></select></label>
+        <label>Exit station<select id="commuter-destination"></select></label>
+      </div>
+      <button id="commuter-action" class="primary" type="button" hidden></button>
+    </section>
+    <section id="bus-card" class="card" aria-label="Bike-rack bus boarding" hidden>
+      <h2 id="bus-title" role="status"></h2>
+      <p id="bus-status"></p>
+      <div id="bus-options">
+        <label>Bus route<select id="bus-line"></select></label>
+        <label>Exit stop<select id="bus-destination"></select></label>
+      </div>
+      <button id="bus-action" class="primary" type="button" hidden></button>
+    </section>
+    <section id="ferry-card" class="card" aria-label="Ferry boarding" hidden>
+      <h2 id="ferry-title" role="status"></h2>
+      <p id="ferry-status"></p>
+      <label id="ferry-picker" hidden>Ferry destination
+        <select id="ferry-destination"></select>
+      </label>
+      <button id="ferry-action" class="primary" type="button" hidden></button>
+    </section>
+    <aside class="minimap" aria-label="New York regional map">
+      <div class="mini-header"><span id="mini-title">New York City</span><span>↑ N</span></div>
+      <canvas id="mini" width="440" height="350" aria-label="Map with current position"></canvas>
+    </aside>
+    <div class="touch" id="touch" hidden aria-label="Ride controls">
+      <button data-key="KeyA" aria-label="Steer left">←</button>
+      <button data-key="KeyB" aria-label="Ring bike bell">Bell</button>
+      <button data-key="KeyW" aria-label="Pedal">↑</button>
+      <button data-key="KeyD" aria-label="Steer right">→</button>
+      <button data-key="KeyH" aria-label="Bunny hop. Hold to crouch, release to hop">Hop</button>
+      <button data-key="KeyS" aria-label="Brake and reverse">↓</button>
+    </div>
+    <a class="source" href="./credits.html" target="_blank" rel="noopener">Map and asset credits</a>
+    <div id="loading" role="status">Loading New York City…</div>
+  </main>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>

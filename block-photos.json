@@ -1,0 +1,346 @@
+{
+  "1001701": [
+    {"image": "block-nom-wah", "start": [-1953.45, 7281.9], "end": [-1953.24, 7269.85], "bottom": 0.25, "top": 4.85, "depth": 0.36},
+    {"image": "block-nom-wah-upper", "start": [-1953.45, 7281.9], "end": [-1953.24, 7269.85], "bottom": 4.85, "top": 8.45, "depth": 0.36}
+  ],
+  "1001710": [
+    {"image": "block-chinatown-post-office", "start": [-1942.81, 7280.52], "end": [-1926.21, 7290.21], "bottom": 0.35, "top": 4.27, "depth": 0.55}
+  ],
+  "1001713": [
+    {"image": "refresh-mabu", "start": [-1939.7, 7243.0], "end": [-1941.64, 7250.03], "bottom": 0.3, "top": 4.3, "depth": 0.38},
+    {"image": "refresh-doyers-barber", "start": [-1941.64, 7250.03], "end": [-1942.74, 7254.0], "bottom": 0.3, "top": 3.2, "depth": 0.38}
+  ],
+  "1016177": [
+    {"image": "streets-east-20th-1016177-21", "start": [-1113.1, 4614.6], "end": [-1136.6, 4601.6], "bottom": 2.65, "top": 11.5, "depth": 0.4, "survey": false}
+  ],
+  "1016178": [
+    {"image": "streets-east-20th-1016178-20", "start": [-1136.6, 4601.6], "end": [-1143.5, 4597.8], "bottom": 1.65, "top": 11.5, "depth": 0.4, "survey": false}
+  ],
+  "1016179": [
+    {"image": "streets-clear-east-20th-19", "start": [-1144.2, 4598.9], "end": [-1154.5, 4593.2], "bottom": 2.68, "top": 11.5, "depth": 0.4, "survey": false}
+  ],
+  "1016180": [
+    {"image": "streets-east-20th-1016180-18", "start": [-1154.7, 4591.6], "end": [-1159.3, 4589.1], "bottom": 1.65, "top": 11.5, "depth": 0.4, "survey": false}
+  ],
+  "1016181": [
+    {"image": "streets-east-20th-1016181-17", "start": [-1159.3, 4589.1], "end": [-1170.0, 4583.2], "bottom": 1.65, "top": 11.5, "depth": 0.4, "survey": false}
+  ],
+  "1016182": [
+    {"image": "streets-clear-roosevelt-birthplace", "start": [-1173.1, 4587.52], "end": [-1185.2, 4580.83], "bottom": 2.6, "top": 14.1, "depth": 0.38, "survey": false}
+  ],
+  "1016183": [
+    {"image": "streets-east-20th-1016183-14", "start": [-1192.7, 4570.6], "end": [-1203.2, 4564.8], "bottom": 1.65, "top": 11.5, "depth": 0.4, "survey": false},
+    {"image": "streets-east-20th-1016183-15", "start": [-1183.2, 4575.9], "end": [-1192.7, 4570.6], "bottom": 1.65, "top": 11.5, "depth": 0.4, "survey": false}
+  ],
+  "1016184": [
+    {"image": "borough-goelet-east-20th", "start": [-1203.7, 4565.8], "end": [-1222.7, 4555.3], "bottom": 4, "top": 38, "depth": 0.35}
+  ],
+  "1016201": [
+    {"image": "streets-east-20th-1016201-00", "start": [-1220.1, 4536.6], "end": [-1205.9, 4544.5], "bottom": 1.65, "top": 11.5, "depth": 0.4, "survey": true},
+    {"image": "streets-east-20th-1016201-01", "start": [-1205.9, 4544.5], "end": [-1202.8, 4546.2], "bottom": 1.65, "top": 11.5, "depth": 0.4, "survey": true}
+  ],
+  "1016202": [
+    {"image": "streets-east-20th-1016202-02", "start": [-1203.0, 4545.2], "end": [-1197.7, 4548.1], "bottom": 2.84, "top": 11.5, "depth": 0.4, "survey": false}
+  ],
+  "1016203": [
+    {"image": "streets-east-20th-1016203-03", "start": [-1194.8, 4548.5], "end": [-1191.8, 4550.1], "bottom": 3.12, "top": 11.5, "depth": 0.4, "survey": false}
+  ],
+  "1016204": [
+    {"image": "streets-east-20th-1016204-04", "start": [-1192.1, 4550.5], "end": [-1185.9, 4553.9], "bottom": 1.65, "top": 11.5, "depth": 0.4, "survey": false}
+  ],
+  "1016205": [
+    {"image": "streets-east-20th-1016205-05", "start": [-1186.1, 4554.3], "end": [-1180.4, 4557.5], "bottom": 1.65, "top": 11.5, "depth": 0.4, "survey": false}
+  ],
+  "1016206": [
+    {"image": "streets-east-20th-1016206-06", "start": [-1180.4, 4557.5], "end": [-1174.9, 4560.6], "bottom": 1.65, "top": 11.5, "depth": 0.4, "survey": false}
+  ],
+  "1016207": [
+    {"image": "streets-east-20th-1016207-07", "start": [-1174.6, 4560.1], "end": [-1167.9, 4563.8], "bottom": 1.65, "top": 11.5, "depth": 0.4, "survey": false}
+  ],
+  "1016209": [
+    {"image": "streets-east-20th-1016209-10", "start": [-1146.1, 4576.6], "end": [-1141.6, 4579.1], "bottom": 1.65, "top": 11.5, "depth": 0.4, "survey": false}
+  ],
+  "1016210": [
+    {"image": "streets-clear-east-20th-11", "start": [-1141.6, 4579.1], "end": [-1135.0, 4582.7], "bottom": 2.68, "top": 11.5, "depth": 0.4, "survey": false}
+  ],
+  "1016211": [
+    {"image": "streets-clear-east-20th-12", "start": [-1135.0, 4582.7], "end": [-1121.7, 4590.1], "bottom": 2.57, "top": 11.5, "depth": 0.4, "survey": false}
+  ],
+  "1016213": [
+    {"image": "streets-clear-east-20th-13", "start": [-1121.7, 4590.1], "end": [-1114.9, 4593.9], "bottom": 1.63, "top": 11.5, "depth": 0.4, "survey": false}
+  ],
+  "1077441": [
+    {"image": "refresh-artbean", "start": [-1950.9, 7255.4], "end": [-1949.8, 7251.5], "bottom": 0.35, "top": 3.9, "depth": 0.38}
+  ],
+  "1080755": [
+    {"image": "borough-abc-kitchen", "start": [-1239.4, 4694.5], "end": [-1229.1, 4700.3], "bottom": 1.1, "top": 7.7, "depth": 0.35}
+  ],
+  "2011004": [
+    {"image": "streets-east-fordham-2011004-12", "start": [6778.2, -9095.1], "end": [6770.3, -9096.2], "bottom": 1.75, "top": 10.8, "depth": 0.4, "survey": false}
+  ],
+  "2011005": [
+    {"image": "streets-east-fordham-2011005-13", "start": [6789.7, -9093.5], "end": [6781.0, -9094.7], "bottom": 2.31, "top": 9.98, "depth": 0.4, "survey": false}
+  ],
+  "2011900": [
+    {"image": "block-piattini", "start": [7302.75, -8307.0], "end": [7310.65, -8319.22], "bottom": 1.7, "top": 5.35, "depth": 0.36}
+  ],
+  "2011902": [
+    {"image": "block-enzos", "start": [7265.36, -8249.29], "end": [7271.17, -8258.35], "bottom": 2.45, "top": 8.75, "depth": 0.36},
+    {"image": "block-parisienne", "start": [7271.18, -8258.27], "end": [7273.69, -8262.28], "bottom": 1.9, "top": 5.55, "depth": 0.36}
+  ],
+  "2011903": [
+    {"image": "block-emilias", "start": [7252.92, -8230.14], "end": [7256.96, -8236.44], "bottom": 0.18, "top": 4.5, "depth": 0.36}
+  ],
+  "2011904": [
+    {"image": "block-san-gennaro", "start": [7249.33, -8224.25], "end": [7252.56, -8229.25], "bottom": 2.15, "top": 5.4, "depth": 0.36}
+  ],
+  "2012121": [
+    {"image": "refresh-euroalb", "start": [7263.7, -8207.6], "end": [7259.45, -8200.91], "bottom": 0.15, "top": 4.75, "depth": 0.38}
+  ],
+  "2012122": [
+    {"image": "refresh-estrella-azteca", "start": [7267.9, -8213.4], "end": [7264.0, -8207.4], "bottom": 0.9, "top": 4.55, "depth": 0.38}
+  ],
+  "2012124": [
+    {"image": "block-marios", "start": [7288.67, -8245.46], "end": [7280.54, -8232.87], "bottom": 1.6, "top": 9.55, "depth": 0.36}
+  ],
+  "2013478": [
+    {"image": "streets-east-fordham-2013478-11", "start": [6735.3, -9102.5], "end": [6732.0, -9103.3], "bottom": 2.75, "top": 10.8, "depth": 0.4, "survey": false},
+    {"image": "streets-clear-east-fordham-10", "start": [6732.0, -9103.3], "end": [6720.9, -9106.2], "bottom": 2.85, "top": 10.8, "depth": 0.4, "survey": false}
+  ],
+  "2013600": [
+    {"image": "streets-east-fordham-2013600-05", "start": [6611.9, -9133.0], "end": [6586.5, -9139.7], "bottom": 1.75, "top": 10.8, "depth": 0.4, "survey": true},
+    {"image": "streets-east-fordham-2013600-06", "start": [6618.5, -9131.3], "end": [6611.9, -9133.0], "bottom": 3.28, "top": 10.8, "depth": 0.4, "survey": true},
+    {"image": "streets-clear-best-italian-pizza", "start": [6592.25, -9138.18], "end": [6596.5, -9137.06], "bottom": 2.92, "top": 3.88, "depth": 0.38, "survey": true}
+  ],
+  "2013601": [
+    {"image": "streets-east-fordham-2013601-07", "start": [6633.8, -9128.4], "end": [6618.4, -9132.2], "bottom": 1.75, "top": 10.8, "depth": 0.4, "survey": false},
+    {"image": "streets-east-fordham-2013601-08", "start": [6649.1, -9124.5], "end": [6633.8, -9128.4], "bottom": 2.85, "top": 10.8, "depth": 0.4, "survey": false}
+  ],
+  "2013622": [
+    {"image": "streets-east-fordham-2013622-04", "start": [6792.9, -9148.1], "end": [6797.4, -9150.2], "bottom": 2.66, "top": 9.41, "depth": 0.4, "survey": true},
+    {"image": "streets-clear-east-fordham-03", "start": [6788.5, -9146.1], "end": [6792.9, -9148.1], "bottom": 2.76, "top": 9.41, "depth": 0.4, "survey": true}
+  ],
+  "2013623": [
+    {"image": "streets-clear-east-fordham-02", "start": [6773.9, -9140.0], "end": [6788.0, -9145.8], "bottom": 2.67, "top": 8.22, "depth": 0.4, "survey": true}
+  ],
+  "2013624": [
+    {"image": "streets-east-fordham-2013624-00", "start": [6760.5, -9133.4], "end": [6770.5, -9138.3], "bottom": 1.75, "top": 9.44, "depth": 0.4, "survey": true}
+  ],
+  "2092244": [
+    {"image": "borough-morrone-pastry", "start": [7286.6, -8282.8], "end": [7294.1, -8294.1], "bottom": 0.1, "top": 5.4, "depth": 0.35}
+  ],
+  "2094635": [
+    {"image": "block-zero-otto-nove", "start": [7294.14, -8294.15], "end": [7298.96, -8301.34], "bottom": 1.9, "top": 7.35, "depth": 0.36}
+  ],
+  "2116006": [
+    {"image": "borough-bronx-library-center", "start": [6798.4, -9190], "end": [6793.6, -9250.2], "bottom": 0.4, "top": 22, "depth": 0.35}
+  ],
+  "3000088": [
+    {"image": "block-55-washington", "start": [-1219.6, 8534.38], "end": [-1222.23, 8592.72], "bottom": 0.38, "top": 30.2, "depth": 0.38},
+    {"image": "block-55-washington-front", "start": [-1222.3, 8594.8], "end": [-1152.8, 8597.9], "bottom": 0.85, "top": 30.25, "depth": 0.5},
+    {"image": "refresh-washington-east", "start": [-1219.6, 8534.38], "end": [-1220.64, 8558.0], "bottom": 1.4, "top": 6.2, "depth": 0.38}
+  ],
+  "3062297": [
+    {"image": "streets-clear-berry-street-23", "start": [1196.4, 6984.9], "end": [1215.7, 6961.3], "bottom": 1.71, "top": 6.48, "depth": 0.4, "survey": false}
+  ],
+  "3062364": [
+    {"image": "streets-berry-street-3062364-22", "start": [1176.7, 7008.8], "end": [1184.4, 6999.4], "bottom": 1.65, "top": 10.75, "depth": 0.4, "survey": false},
+    {"image": "streets-clear-berry-street-21", "start": [1173.2, 7013.1], "end": [1176.7, 7008.8], "bottom": 1.49, "top": 10.75, "depth": 0.4, "survey": false}
+  ],
+  "3062367": [
+    {"image": "streets-berry-street-3062367-07", "start": [1182.7, 7030.7], "end": [1179.6, 7034.4], "bottom": 1.65, "top": 10.75, "depth": 0.4, "survey": false},
+    {"image": "streets-berry-street-3062367-08", "start": [1192.9, 7018.1], "end": [1182.7, 7030.7], "bottom": 1.65, "top": 10.75, "depth": 0.4, "survey": false},
+    {"image": "streets-berry-street-3062367-09", "start": [1198.8, 7010.9], "end": [1192.9, 7018.1], "bottom": 1.65, "top": 10.75, "depth": 0.4, "survey": false}
+  ],
+  "3062400": [
+    {"image": "streets-berry-street-3062400-13", "start": [1118.2, 7081.9], "end": [1124.8, 7074.2], "bottom": 1.65, "top": 4.74, "depth": 0.4, "survey": true},
+    {"image": "streets-clear-berry-street-14", "start": [1126.7, 7071.9], "end": [1133.0, 7064.6], "bottom": 2.46, "top": 10.75, "depth": 0.4, "survey": true}
+  ],
+  "3065317": [
+    {"image": "borough-greenpoint-bank", "start": [1834.9, 5791.45], "end": [1827.6, 5772.15], "bottom": 0.15, "top": 15.8, "depth": 0.85}
+  ],
+  "3068243": [
+    {"image": "borough-bamontes", "start": [2007.7, 7032], "end": [2000, 7033], "bottom": 0.12, "top": 6.7, "depth": 0.35}
+  ],
+  "3319525": [
+    {"image": "streets-clear-berry-street-03", "start": [1143.4, 7082.2], "end": [1138.7, 7087.9], "bottom": 1.32, "top": 8.98, "depth": 0.4, "survey": false}
+  ],
+  "3320098": [
+    {"image": "streets-berry-street-3320098-04", "start": [1146.5, 7078.4], "end": [1143.4, 7082.2], "bottom": 1.65, "top": 8.98, "depth": 0.4, "survey": false}
+  ],
+  "3320099": [
+    {"image": "streets-berry-street-3320099-00", "start": [1129.5, 7099.3], "end": [1125.0, 7104.8], "bottom": 2.25, "top": 8.98, "depth": 0.4, "survey": false}
+  ],
+  "3320100": [
+    {"image": "streets-berry-street-3320100-01", "start": [1134.1, 7093.5], "end": [1129.5, 7099.3], "bottom": 1.65, "top": 8.98, "depth": 0.4, "survey": false}
+  ],
+  "3320101": [
+    {"image": "streets-berry-street-3320101-02", "start": [1138.7, 7087.9], "end": [1134.1, 7093.5], "bottom": 1.65, "top": 8.98, "depth": 0.4, "survey": false}
+  ],
+  "3324901": [
+    {"image": "streets-berry-street-3324901-10", "start": [1222.8, 6981.7], "end": [1214.6, 6991.7], "bottom": 1.65, "top": 8.68, "depth": 0.4, "survey": false}
+  ],
+  "3329425": [
+    {"image": "refresh-visual-comfort", "start": [-1240.14, 8557.0], "end": [-1239.1, 8533.5], "bottom": 1.0, "top": 5.8, "depth": 0.65}
+  ],
+  "3329975": [
+    {"image": "streets-berry-street-3329975-16", "start": [1145.3, 7047.4], "end": [1156.5, 7033.6], "bottom": 2.09, "top": 7.78, "depth": 0.4, "survey": false},
+    {"image": "streets-clear-berry-street-18", "start": [1159.9, 7029.4], "end": [1165.2, 7022.9], "bottom": 1.81, "top": 7.78, "depth": 0.4, "survey": false}
+  ],
+  "3335876": [
+    {"image": "block-thomson-meter", "start": [-1225.26, 8654.1], "end": [-1226.89, 8690.9], "bottom": 0.45, "top": 23.5, "depth": 0.54}
+  ],
+  "3344163": [
+    {"image": "block-washington-west-lofts", "start": [-1237.5, 8516.8], "end": [-1236.13, 8473.35], "bottom": 2.65, "top": 16.2, "depth": 0.5}
+  ],
+  "3388012": [
+    {"image": "block-washington-east-lofts", "start": [-1218.41, 8491.12], "end": [-1219.37, 8520.42], "bottom": 3.25, "top": 16.2, "depth": 0.55}
+  ],
+  "3398167": [
+    {"image": "streets-berry-street-3398167-06", "start": [1179.7, 7035.3], "end": [1170.5, 7046.7], "bottom": 1.65, "top": 10.75, "depth": 0.4, "survey": true},
+    {"image": "streets-berry-street-3398167-11", "start": [1193.4, 7046.5], "end": [1180.3, 7062.5], "bottom": 1.65, "top": 10.75, "depth": 0.4, "survey": true},
+    {"image": "streets-clear-berry-street-05", "start": [1170.5, 7046.7], "end": [1159.2, 7060.5], "bottom": 1.78, "top": 10.75, "depth": 0.4, "survey": true}
+  ],
+  "3418134": [
+    {"image": "streets-berry-street-3418134-19", "start": [1165.2, 7022.9], "end": [1167.6, 7020.0], "bottom": 1.65, "top": 6.28, "depth": 0.4, "survey": false},
+    {"image": "streets-clear-berry-street-20", "start": [1167.6, 7020.0], "end": [1173.2, 7013.1], "bottom": 1.37, "top": 6.28, "depth": 0.4, "survey": false}
+  ],
+  "3421344": [
+    {"image": "streets-clear-berry-street-12", "start": [1112.7, 7087.6], "end": [1118.1, 7081.0], "bottom": 1.18, "top": 6.88, "depth": 0.4, "survey": false}
+  ],
+  "4009034": [
+    {"image": "astoria-il-fornaio-sign", "start": [4694.2, 1577.0], "end": [4688.1, 1573.2], "bottom": 3.2, "top": 7.65, "depth": 0.35}
+  ],
+  "4009151": [
+    {"image": "astoria-teapsy", "start": [4710.45, 1558.15], "end": [4715.4, 1561.2], "bottom": 1.5, "top": 4.65, "depth": 0.35}
+  ],
+  "4009152": [
+    {"image": "astoria-bagels-on-the-ave", "start": [4704.8, 1554.6], "end": [4708.9, 1557.2], "bottom": 0.18, "top": 4.1, "depth": 0.35}
+  ],
+  "4010768": [
+    {"image": "borough-astoria-theatre", "start": [5064.2, 1755], "end": [5070.3, 1744.7], "bottom": 4.3, "top": 19.8, "depth": 0.35}
+  ],
+  "4032420": [
+    {"image": "borough-fair-theatre", "start": [8145.6, 1849.1], "end": [8113.7, 1842], "bottom": 3.05, "top": 8.6, "depth": 0.35}
+  ],
+  "4082583": [
+    {"image": "streets-woodbine-street-4082583-00", "start": [5707.1, 8642.3], "end": [5709.7, 8639.0], "bottom": 1.75, "top": 8.3, "depth": 0.4, "survey": true},
+    {"image": "streets-woodbine-street-4082583-01", "start": [5709.7, 8639.0], "end": [5721.0, 8624.7], "bottom": 2.41, "top": 8.3, "depth": 0.4, "survey": true}
+  ],
+  "4082611": [
+    {"image": "streets-woodbine-street-4082611-14", "start": [5726.8, 8647.6], "end": [5721.5, 8654.5], "bottom": 2.56, "top": 8.08, "depth": 0.4, "survey": true},
+    {"image": "streets-woodbine-street-4082611-15", "start": [5737.2, 8634.2], "end": [5726.8, 8647.6], "bottom": 2.53, "top": 8.3, "depth": 0.4, "survey": true}
+  ],
+  "4082633": [
+    {"image": "streets-woodbine-street-4082633-02", "start": [5734.8, 8606.8], "end": [5749.4, 8587.9], "bottom": 3.07, "top": 8.3, "depth": 0.4, "survey": false}
+  ],
+  "4082653": [
+    {"image": "streets-woodbine-street-4082653-12", "start": [5789.6, 8533.1], "end": [5793.2, 8528.5], "bottom": 1.75, "top": 8.3, "depth": 0.4, "survey": false}
+  ],
+  "4082654": [
+    {"image": "streets-woodbine-street-4082654-11", "start": [5784.7, 8539.5], "end": [5789.6, 8533.1], "bottom": 1.75, "top": 8.3, "depth": 0.4, "survey": false}
+  ],
+  "4082655": [
+    {"image": "streets-woodbine-street-4082655-10", "start": [5779.6, 8546.1], "end": [5784.7, 8539.5], "bottom": 1.75, "top": 8.3, "depth": 0.4, "survey": false}
+  ],
+  "4082656": [
+    {"image": "streets-clear-woodbine-street-09", "start": [5774.5, 8552.7], "end": [5779.6, 8546.1], "bottom": 2.68, "top": 8.3, "depth": 0.4, "survey": false}
+  ],
+  "4082657": [
+    {"image": "streets-woodbine-street-4082657-07", "start": [5769.4, 8560.3], "end": [5771.5, 8557.6], "bottom": 1.75, "top": 8.3, "depth": 0.4, "survey": true},
+    {"image": "streets-woodbine-street-4082657-08", "start": [5771.5, 8557.6], "end": [5774.6, 8553.6], "bottom": 1.75, "top": 8.3, "depth": 0.4, "survey": true}
+  ],
+  "4082658": [
+    {"image": "streets-woodbine-street-4082658-05", "start": [5766.2, 8564.5], "end": [5769.4, 8560.3], "bottom": 1.75, "top": 8.3, "depth": 0.4, "survey": true}
+  ],
+  "4082659": [
+    {"image": "streets-woodbine-street-4082659-06", "start": [5761.6, 8573.9], "end": [5765.2, 8569.1], "bottom": 1.75, "top": 8.3, "depth": 0.4, "survey": true}
+  ],
+  "4082660": [
+    {"image": "streets-woodbine-street-4082660-04", "start": [5756.1, 8579.9], "end": [5759.6, 8575.3], "bottom": 1.75, "top": 8.3, "depth": 0.4, "survey": false}
+  ],
+  "4082661": [
+    {"image": "streets-woodbine-street-4082661-03", "start": [5752.4, 8584.7], "end": [5756.1, 8579.9], "bottom": 1.75, "top": 8.3, "depth": 0.4, "survey": false}
+  ],
+  "4082669": [
+    {"image": "streets-clear-woodbine-street-16", "start": [5764.1, 8597.9], "end": [5749.5, 8616.9], "bottom": 2.04, "top": 8.3, "depth": 0.4, "survey": false}
+  ],
+  "4082670": [
+    {"image": "streets-woodbine-street-4082670-17", "start": [5770.0, 8591.6], "end": [5766.3, 8596.4], "bottom": 1.75, "top": 8.3, "depth": 0.4, "survey": true}
+  ],
+  "4082671": [
+    {"image": "streets-woodbine-street-4082671-18", "start": [5774.4, 8584.8], "end": [5769.9, 8590.7], "bottom": 1.75, "top": 8.3, "depth": 0.4, "survey": false}
+  ],
+  "4082672": [
+    {"image": "streets-woodbine-street-4082672-19", "start": [5779.4, 8578.5], "end": [5774.4, 8584.8], "bottom": 1.75, "top": 8.3, "depth": 0.4, "survey": false}
+  ],
+  "4082673": [
+    {"image": "streets-woodbine-street-4082673-20", "start": [5786.2, 8573.2], "end": [5783.7, 8576.5], "bottom": 1.75, "top": 8.3, "depth": 0.4, "survey": true}
+  ],
+  "4082674": [
+    {"image": "streets-clear-woodbine-street-21", "start": [5791.4, 8566.5], "end": [5786.2, 8573.2], "bottom": 2.18, "top": 8.3, "depth": 0.4, "survey": true}
+  ],
+  "4082675": [
+    {"image": "streets-woodbine-street-4082675-22", "start": [5796.5, 8560.0], "end": [5791.4, 8566.5], "bottom": 1.75, "top": 8.3, "depth": 0.4, "survey": true}
+  ],
+  "4082676": [
+    {"image": "streets-clear-woodbine-street-23", "start": [5801.6, 8553.4], "end": [5796.5, 8560.0], "bottom": 2.54, "top": 8.3, "depth": 0.4, "survey": true}
+  ],
+  "4082677": [
+    {"image": "streets-clear-woodbine-street-24", "start": [5806.4, 8546.1], "end": [5801.5, 8552.5], "bottom": 2.68, "top": 8.3, "depth": 0.4, "survey": false}
+  ],
+  "4082678": [
+    {"image": "streets-woodbine-street-4082678-25", "start": [5809.7, 8541.8], "end": [5806.4, 8546.1], "bottom": 1.75, "top": 8.3, "depth": 0.4, "survey": false}
+  ],
+  "4542099": [
+    {"image": "block-astoria-30th-corner", "start": [4437.38, 1417.22], "end": [4424.51, 1408.72], "bottom": 0.15, "top": 20.95, "depth": 0.35},
+    {"image": "block-astoria-30th-street-side", "start": [4422.9, 1441.4], "end": [4437.31, 1417.32], "bottom": 1.35, "top": 18.25, "depth": 0.36}
+  ],
+  "5000004": [
+    {"image": "block-st-george-post-office", "start": [-8474.8, 15408.45], "end": [-8471.24, 15451.05], "bottom": 0.9, "top": 12.35, "depth": 0.97},
+    {"image": "block-st-george-post-office-return", "start": [-8446.37, 15406.01], "end": [-8474.77, 15408.4], "bottom": 0.58, "top": 12.2, "depth": 0.4}
+  ],
+  "5000031": [
+    {"image": "bay-street-former-bank", "start": [-8520.15, 15383.4], "end": [-8521.67, 15374.6], "bottom": 0.25, "top": 9.1, "depth": 0.35}
+  ],
+  "5014552": [
+    {"image": "borough-tompkinsville-theatre", "start": [-8892, 15850.5], "end": [-8911.8, 15865.35], "bottom": 0.25, "top": 8.8, "depth": 0.35}
+  ],
+  "5065898": [
+    {"image": "streets-nelson-avenue-5065898-00", "start": [-14596.3, 26138.6], "end": [-14593.8, 26142.7], "bottom": 1.55, "top": 7.78, "depth": 0.4, "survey": false}
+  ],
+  "5065930": [
+    {"image": "streets-nelson-avenue-5065930-07", "start": [-14542.5, 26238.2], "end": [-14540.1, 26240.4], "bottom": 1.55, "top": 4.82, "depth": 0.4, "survey": true},
+    {"image": "streets-nelson-avenue-5065930-08", "start": [-14538.8, 26234.2], "end": [-14536.4, 26236.5], "bottom": 1.86, "top": 4.82, "depth": 0.4, "survey": true}
+  ],
+  "5065931": [
+    {"image": "streets-nelson-avenue-5065931-06", "start": [-14553.1, 26220.7], "end": [-14549.0, 26224.6], "bottom": 1.55, "top": 6.78, "depth": 0.4, "survey": false}
+  ],
+  "5065933": [
+    {"image": "streets-nelson-avenue-5065933-04", "start": [-14569.0, 26196.2], "end": [-14564.9, 26203.0], "bottom": 2.3, "top": 7.8, "depth": 0.4, "survey": false}
+  ],
+  "5065935": [
+    {"image": "streets-nelson-avenue-5065935-02", "start": [-14576.5, 26178.3], "end": [-14573.7, 26183.4], "bottom": 1.55, "top": 6.98, "depth": 0.4, "survey": false}
+  ],
+  "5067387": [
+    {"image": "streets-clear-nelson-avenue-12", "start": [-14614.9, 26163.2], "end": [-14618.8, 26160.8], "bottom": 2.69, "top": 7.8, "depth": 0.4, "survey": true}
+  ],
+  "5067388": [
+    {"image": "streets-nelson-avenue-5067388-13", "start": [-14602.4, 26184.0], "end": [-14608.6, 26179.9], "bottom": 2.61, "top": 7.8, "depth": 0.4, "survey": false}
+  ],
+  "5067409": [
+    {"image": "streets-nelson-avenue-5067409-14", "start": [-14579.7, 26225.8], "end": [-14588.8, 26219.9], "bottom": 2.3, "top": 7.8, "depth": 0.4, "survey": true}
+  ],
+  "5067410": [
+    {"image": "streets-nelson-avenue-5067410-17", "start": [-14570.2, 26240.3], "end": [-14576.0, 26236.8], "bottom": 2.03, "top": 3.93, "depth": 0.4, "survey": true}
+  ],
+  "5067428": [
+    {"image": "streets-clear-engine-162", "start": [-14527.0, 26294.1], "end": [-14518.4, 26299.6], "bottom": 2.72, "top": 7.85, "depth": 0.38, "survey": true}
+  ],
+  "5107669": [
+    {"image": "streets-nelson-avenue-5107669-10", "start": [-14507.9, 26279.3], "end": [-14505.2, 26282.0], "bottom": 1.55, "top": 3.88, "depth": 0.4, "survey": false}
+  ],
+  "5110428": [
+    {"image": "borough-st-george-theatre", "start": [-8641, 15336], "end": [-8603.8, 15314.2], "bottom": 2.05, "top": 20.2, "depth": 0.35}
+  ]
+}
